@@ -31,8 +31,8 @@ First, grab the npm package:
 After that, a *hello world* program which logs "Hello World!" to the console 
 would look like this: (Node.js)
 
-```ecmascript 6
-const {connect, createNoop} = require("1e14");
+```javascript
+import {connect, createNoop} from "1e14";
 const noop = createNoop();
 connect(noop.o.d_val, console.log);
 noop.i.d_val("Hello World!");
