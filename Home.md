@@ -5,7 +5,7 @@ What is 1e14?
 
 (pronounced: "one-e-fourteen" or "lela")
 
-*1e14 = 100,000,000,000,000 = hundred trillion = approx. number of synapses in
+> *1e14 = 100,000,000,000,000 = hundred trillion = approx. number of synapses in
 the human brain*
 
 With 1e14, you build programs as graphs. Sharing certain features with 
