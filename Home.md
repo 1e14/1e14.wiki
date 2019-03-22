@@ -1,12 +1,41 @@
-Welcome to the **1e14** wiki!
-
 What is 1e14?
 -------------
 
-1e14 = 100,000,000,000,000 = hundred trillion = approx. number of synapses in the human brain
-
 **1e14** is a minimal API for building *function graphs*.
 
-With 1e14, you can build function graphs from basic building blocks. 1e14 
-serves as basis for a wide variety of applications, ranging from financial 
-simulations, through games and web applications, to artificial intelligence.
+(pronounced: "one-e-fourteen" or "lela")
+
+*1e14 = 100,000,000,000,000 = hundred trillion = approx. number of synapses in
+the human brain*
+
+With 1e14, you build programs as graphs. Sharing certain features with 
+[flow-based programming](https://en.wikipedia.org/wiki/Flow-based_programming)
+and [dataflow programming](https://en.wikipedia.org/wiki/Dataflow_programming), 
+1e14 focuses on the path of data through the program data rather than on 
+control flow.
+
+As a result, 1e14 lends itself very well to asynchronicity, distributed 
+computing, and
+[visual programming](https://en.wikipedia.org/wiki/Visual_programming_language).
+In fact, one of the main motivating factors behind 1e14 was to serve as a basis 
+for a 
+[low-code development platform](https://en.wikipedia.org/wiki/Low-code_development_platform).
+
+Getting Started
+---------------
+
+First, grab the npm package:
+
+`npm i 1e14`
+
+After that, a *hello world* program which logs "Hello World!" to the console 
+would look like this: (Node.js)
+
+```ecmascript 6
+const {connect, createNoop} = require("1e14");
+const noop = createNoop();
+connect(noop.o.d_val, console.log);
+noop.i.d_val("Hello World!");
+```
+
+For further features and examples check out the API reference.
