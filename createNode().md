@@ -1,4 +1,4 @@
-Signature: `createNode(outFields, createInPorts)`
+Usage: `createNode(outFields, createInPorts)`
 
 Module: [1e14](https://www.npmjs.com/package/1e14)
 

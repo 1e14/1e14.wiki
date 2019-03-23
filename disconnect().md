@@ -1,4 +1,4 @@
-Signature: `disconnect(outPort[, inPort])`
+Usage: `disconnect(outPort[, inPort])`
 
 Module: [1e14](https://www.npmjs.com/package/1e14)
 
