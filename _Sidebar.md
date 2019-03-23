@@ -5,6 +5,8 @@
     3. [Tags](Key-Concepts#tags)
 3. Advanced Topics
     1. [[Port Naming]]
+    2. [[Custom Nodes]]
+    3. [[Composite Nodes]] 
 4. API Reference
     1. Core API
         1. [[createNode()]]
