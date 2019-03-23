@@ -6,7 +6,7 @@ Implementing composite nodes is fairly simple with a factory function, in 3 step
 2. Connecting child nodes
 3. Exposing relevant ports as own ports
 
-```javascript
+```typescript
 import {connect} from "1e14";
 function createComposite() {
     // step #1 

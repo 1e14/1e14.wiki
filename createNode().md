@@ -14,9 +14,11 @@ Both input and output functions take two arguments:
 * `i`, a collection of functions that serve as the node's input ports
 * `o`, a collection of structures that serve as output ports (the specifics of these structures are not relevant to their usage)
 
-```javascript
-const {connect, createNode} = require("1e14");
-const node = createNode(["d_out"], (outputs) => ({
+```typescript
+import {connect, createNode} from "1e14";
+type In = {d_in: number};
+type Out = {d_out: number};
+const node = createNode<In, Out>(["d_out"], (outputs) => ({
   d_in: (value, tag) => outputs.d_out(value, tag)
 }));
 connect(node.o.d_out, console.log);

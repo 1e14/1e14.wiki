@@ -31,7 +31,7 @@ First, grab the npm package:
 After that, a *hello world* program which logs "Hello World!" to the console 
 would look like this: (Node.js)
 
-```javascript
+```typescript
 import {connect, createNoop} from "1e14";
 const noop = createNoop();
 connect(noop.o.d_val, console.log);

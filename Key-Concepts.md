@@ -21,7 +21,7 @@ Tags
 
 1e14 allows impulses rippling through the graph to be marked with a unique *tag*, so they can be identified and [synchronized](Syncer) when necessary. Every input port takes `tag` as an optional second argument.
 
-```javascript
+```typescript
 node.i.d_val("foo", "1")
 ```
 

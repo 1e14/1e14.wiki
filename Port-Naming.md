@@ -8,7 +8,7 @@ Most nodes have a fixed number of ports. Some nodes however, like flow control n
 * **"err_"**: Sends error event. Separate from "ev_" for clarity.
 * **"b_"**: Sends bounced inputs. Used in fault-tolerant nodes, and is followed by the name of the input port it bounces. Eg. "b_d_val".
 
-```javascript
+```typescript
 import {createGate} from "1e14-flow";
 const gate = createGate();
 gate.i.st_open(true);

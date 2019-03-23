@@ -6,8 +6,8 @@ Connects an output port to an input port. After a connection is made, when a nod
 
 It's worth noting that input ports are simply functions, and therefore it's possible to 'connect' an output port to a function, eg. `console.log`. 
 
-```javascript
-const {connect} = require("1e14");
+```typescript
+import {connect} from "1e14";
 // ...
 connect(node1.o.d_out, node2.i.d_in);
 connect(node2.o.d_out, console.log);

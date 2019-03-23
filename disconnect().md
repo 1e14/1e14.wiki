@@ -5,7 +5,7 @@ Module: [1e14](https://www.npmjs.com/package/1e14)
 Disconnects an input port from an output port, or, disconnect all input ports
 from an output port.
 
-```javascript
+```typescript
 import {connect, disconnect} from "1e14";
 connect(node2.o.d_out, console.log);
 //...
