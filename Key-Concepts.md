@@ -3,7 +3,7 @@ Function Graph
 
 The *function graph* is a directed, acyclic 'network of functions', in which small bundles of functions (nodes) pass data to other bundles of functions through connections established between them.
 
-Function graphs bear resemblance to [flow-based programming](https://en.wikipedia.org/wiki/Flow-based_programming) (FBP) to the extent that we focus on data flow rather than control flow, and asynchronicity, but differs re. data lifecycle and ownership.
+Function graphs bear resemblance to [flow-based programming](https://en.wikipedia.org/wiki/Flow-based_programming) (FBP) to the extent that we focus on data flow rather than control flow, named ports, and asynchronicity, but differs re. data lifecycle and ownership.
 
 Ports
 -----
