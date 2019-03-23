@@ -4,10 +4,10 @@ Module: [1e14-flow](https://www.npmjs.com/package/1e14-flow)
 
 Type: `Syncer<T>`
 
-Input ports: `T` (user specified)
+Input ports: `T` (user defined)
 
 Output ports:
-* `all`: `T` (user specified)
+* `all`: `T` (user defined)
 
 Synchronizes input values with the same tag from all input ports and emits the synced value on a single output port.
 

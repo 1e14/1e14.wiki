@@ -5,9 +5,9 @@ Module: [1e14-flow](https://www.npmjs.com/package/1e14-flow)
 Type: `Splitter<T>`
 
 Input ports:
-* `all`: `T` (user specified)
+* `all`: `T` (user defined)
 
-Output ports: `T` (user specified)
+Output ports: `T` (user defined)
 
 Splits input into its properties and emits the split value on independent output ports.
 

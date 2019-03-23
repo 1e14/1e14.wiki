@@ -4,10 +4,10 @@ Module: [1e14-flow](https://www.npmjs.com/package/1e14-flow)
 
 Type: `Merger<T>`
 
-Input ports: `T` (user specified)
+Input ports: `T` (user defined)
 
 Output ports:
-* `all`: `T` (user specified)
+* `all`: `T` (user defined)
 
 Merges last input values from all ports and emits merged values on a single output port.
 
