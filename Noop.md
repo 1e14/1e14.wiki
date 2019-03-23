@@ -1,8 +1,8 @@
-Usage: `createNoop()`
+Usage: `createNoop<V>()`
 
 Module: [1e14](https://www.npmjs.com/package/1e14)
 
-Type: `Noop`
+Type: `Noop<V>`
 
 Input ports:
 * `d_val`: `V`
