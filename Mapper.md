@@ -1,4 +1,4 @@
-Usage: `createMapper<I, O>(cb: MapperCallback<I, O>)`
+Usage: `createMapper<I, O>(cb: (value: I, tag?: Tag) => O)`
 
 Module: [1e14-fp](https://www.npmjs.com/package/1e14-fp)
 
