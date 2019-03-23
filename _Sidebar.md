@@ -6,8 +6,11 @@
 3. Advanced Topics
     1. [[Port Naming]]
 4. API Reference
-    1. Core functions
+    1. Core API
         1. [[createNode()]]
+        2. [[connect()]]
+        3. [[disconnect()]]
+        3. [[Noop]]
     2. Extensions
         1. Functional Programming
         2. Flow Control
