@@ -1,6 +1,6 @@
 Usage: `createSequencer<V>()`
 
-Module: [1e14-fp](https://www.npmjs.com/package/1e14-fp)
+Module: [1e14-async](https://www.npmjs.com/package/1e14-async)
 
 Type: `Sequencer<V>`
 
