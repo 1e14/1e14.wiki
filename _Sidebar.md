@@ -7,7 +7,7 @@
     1. [[Port Naming]]
 4. API Reference
     1. Core functions
-        1. [createNode()]
+        1. [[createNode()]]
     2. Extensions
         1. Functional Programming
         2. Flow Control
