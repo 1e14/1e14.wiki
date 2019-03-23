@@ -1,4 +1,4 @@
-Usage: `createFilter<V>()`
+Usage: `createFilter<V>(cb: (value: V, tag?: Tag) => boolean)`
 
 Module: [1e14-fp](https://www.npmjs.com/package/1e14-fp)
 
