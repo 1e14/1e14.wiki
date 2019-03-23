@@ -28,3 +28,8 @@ noop.i.d_val("Hello World!");
 ```
 
 For further features and examples check out the API reference.
+
+Language
+--------
+
+1e14 is written in TypeScript. Examples throughout this wiki are also in TypeScript. 
