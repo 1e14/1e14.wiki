@@ -5,3 +5,12 @@
     3. [Tags](Key-Concepts#tags)
 3. Advanced Topics
     1. [[Port Naming]]
+4. API Reference
+    1. Core functions
+        1. [createNode()]
+    2. Extensions
+        1. Functional Programming
+        2. Flow Control
+        3. Asynchronicity
+        2. Multiplexing
+        2. Timing
