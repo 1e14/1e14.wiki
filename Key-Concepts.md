@@ -19,4 +19,12 @@ Connections are established by assigning input ports to output ports.
 Tags
 ----
 
-In 1e14, each call to an input port can be marked with an *tag*, which can be used for identifying individual impulses, as well as synchronizing inputs from multiple ports. (See `Syncer` in `1e14-flow`.)
+1e14 allows impulses rippling through the graph to be marked with a unique *tag*, so they can be identified and [synchronized](Syncer) when necessary. Every input port takes `tag` as an optional second argument.
+
+```javascript
+node.i.d_val("foo", "1")
+```
+
+Custom nodes are responsible for either preserving or changing the input tag, or specifying an entirely new tag. 
+
+> It's good practice to always supply a tag, even when the application does not require it at the moment. 
