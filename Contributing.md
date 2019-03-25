@@ -36,7 +36,7 @@ Some grunt tasks affect all modules:
 Code Style
 ----------
 
-Follow established style. Webstorm config will be made available later.
+Follow established style. Linting rules are included in the repo. Webstorm config will be made available later.
 
 Commit messages
 ---------------
